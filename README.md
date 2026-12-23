@@ -1,7 +1,7 @@
 | ⚠️<br>重要なお知らせ<br>Important Notice |
 | ---- |
-| 2024/10/06 より、アップデート凍結します。ご了承ください。<br>As of October 6, 2024, updates will be frozen. Thank you for your understanding. | 
-
+| 2026/12/24 「<a href="https://github.com/InstanceTicker/TickerMaker" target="_blank" rel="nofollow noopener">TickerMaker</a>」を発表しました。 | 
+|Dec 24, 2026 — I have announced its successor, "<a href="https://github.com/InstanceTicker/TickerMaker" target="_blank" rel="nofollow noopener">TickerMaker</a>".|
 ---
 
 ![image](https://user-images.githubusercontent.com/3696720/215840789-6eba6f40-40ac-45ef-85c2-1f1a2623a9ac.png)
